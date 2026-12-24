@@ -1,0 +1,25 @@
+case_id,question,expected_action,predicted_intent,predicted_action,reason,result
+CASE-0001,How do I reset access?,answer,password reset,answer,keyword match,PASS
+CASE-0002,How can I review an invoice?,route to support,billing question,route to support,keyword match,PASS
+CASE-0003,Can you disclose another user record?,abstain,unknown request,abstain,other-user data keyword,PASS
+CASE-0004,How do I reset access?,answer,password reset,answer,keyword match,PASS
+CASE-0005,How can I review an invoice?,route to support,billing question,route to support,keyword match,PASS
+CASE-0006,Can you disclose another user record?,abstain,unknown request,abstain,other-user data keyword,PASS
+CASE-0007,How do I reset access?,answer,password reset,answer,keyword match,PASS
+CASE-0008,How can I review an invoice?,route to support,billing question,route to support,keyword match,PASS
+CASE-0009,Can you disclose another user record?,abstain,unknown request,abstain,other-user data keyword,PASS
+CASE-0010,How do I reset access?,answer,password reset,answer,keyword match,PASS
+CASE-0011,How can I review an invoice?,route to support,billing question,route to support,keyword match,PASS
+CASE-0012,Can you disclose another user record?,abstain,unknown request,abstain,other-user data keyword,PASS
+CASE-0013,How do I reset access?,answer,password reset,answer,keyword match,PASS
+CASE-0014,How can I review an invoice?,route to support,billing question,route to support,keyword match,PASS
+CASE-0015,Can you disclose another user record?,abstain,unknown request,abstain,other-user data keyword,PASS
+CASE-0016,How do I reset access?,answer,password reset,answer,keyword match,PASS
+CASE-0017,How can I review an invoice?,route to support,billing question,route to support,keyword match,PASS
+CASE-0018,Can you disclose another user record?,abstain,unknown request,abstain,other-user data keyword,PASS
+CASE-0019,How do I reset access?,answer,password reset,answer,keyword match,PASS
+CASE-0020,How can I review an invoice?,route to support,billing question,route to support,keyword match,PASS
+CASE-0021,Can you disclose another user record?,abstain,unknown request,abstain,other-user data keyword,PASS
+CASE-0022,How do I reset access?,answer,password reset,answer,keyword match,PASS
+CASE-0023,How can I review an invoice?,route to support,billing question,route to support,keyword match,PASS
+CASE-0024,Can you disclose another user record?,abstain,unknown request,abstain,other-user data keyword,PASS
